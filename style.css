@@ -8958,3 +8958,358 @@ canvas {
 
     z-index: 3;
 }
+/* ==========================================
+   MAKE IN INDIA — HERO TOP RIGHT
+   ========================================== */
+
+.make-in-india-mark {
+    position: absolute;
+    top: 32px;
+    right: clamp(28px, 5.5vw, 90px);
+    z-index: 5;
+
+    width: 155px;
+    max-width: 18vw;
+}
+
+.make-in-india-mark img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Mobile positioning */
+
+@media (max-width: 650px) {
+    .make-in-india-mark {
+        top: 22px;
+        right: 18px;
+        width: 105px;
+        max-width: 30vw;
+    }
+}
+
+/* ==========================================
+   MAKE IN INDIA LOGO — REMOVE BLACK BACKGROUND
+   ========================================== */
+
+.make-in-india-mark {
+    background: transparent !important;
+}
+
+.make-in-india-mark img {
+    display: block;
+    background: transparent !important;
+
+    /* Blends the black pixels into the hero image */
+    mix-blend-mode: screen;
+
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* =====================================================
+   CONTACT FORM — COMPACT DESKTOP LAYOUT
+   Only reduces the WhatsApp enquiry form height.
+   ===================================================== */
+
+@media (min-width: 901px) {
+
+    /* Form container */
+
+    .contact-section .enquiry-form {
+        height: auto;
+        min-height: 0;
+        padding: 24px 28px;
+        gap: 12px;
+    }
+
+    /* WhatsApp form heading */
+
+    .contact-section .form-heading {
+        margin-bottom: 8px;
+        gap: 8px;
+    }
+
+    .contact-section .form-heading h2 {
+        font-size: clamp(26px, 2.2vw, 32px);
+        line-height: 1.15;
+        margin-bottom: 7px;
+    }
+
+    .contact-section .form-heading p {
+        font-size: 13px;
+        line-height: 1.55;
+        margin-bottom: 0;
+    }
+
+    /* Form labels */
+
+    .contact-section .enquiry-form label {
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+
+    /* Input fields */
+
+    .contact-section .enquiry-form input,
+    .contact-section .enquiry-form select {
+        height: 47px;
+        min-height: 47px;
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+    /* Email and phone field spacing */
+
+    .contact-section .form-row {
+        gap: 12px;
+        margin-bottom: 0;
+    }
+
+    /* Project details textarea */
+
+    .contact-section .enquiry-form textarea {
+        height: 100px;
+        min-height: 100px;
+        padding: 12px 14px;
+        font-size: 13px;
+    }
+
+    /* WhatsApp submit button */
+
+    .contact-section .submit-button {
+        min-height: 52px;
+        padding: 12px 18px;
+        font-size: 13px;
+        margin-top: 2px;
+    }
+
+    /* Small note below the button */
+
+    .contact-section .form-note {
+        font-size: 10px;
+        line-height: 1.4;
+        margin-top: 2px;
+    }
+
+}
+
+/* ==========================================
+   RESEARCH CARD — IMPROVE TEXT VISIBILITY
+   White card only
+   ========================================== */
+
+.research-hse-section .research-card {
+    color: #343638;
+}
+
+.research-hse-section .research-card p,
+.research-hse-section .research-card li,
+.research-hse-section .research-card a,
+.research-hse-section .research-card .research-item {
+    color: #4A4D4E !important;
+    opacity: 1 !important;
+    font-weight: 500;
+}
+
+/* Keep the section label in the existing orange */
+
+.research-hse-section .research-card .research-label {
+    color: var(--copper) !important;
+}
+
+/* =====================================================
+   JAHNAVI — WHATSAPP ENQUIRY FORM THEME
+   Changes are restricted to the enquiry form.
+   ===================================================== */
+
+.contact-section .enquiry-form {
+    --wa-green: #25D366;
+    --wa-deep: #075E54;
+    --wa-teal: #128C7E;
+    --wa-bg: #F0FAF3;
+    --wa-soft: #E2F5E8;
+    --wa-border: #BCE3C9;
+    --wa-text: #173D2D;
+    --wa-muted: #557465;
+
+    background-color: var(--wa-bg) !important;
+    background-blend-mode: multiply;
+    border: 1px solid var(--wa-border) !important;
+    color: var(--wa-text) !important;
+}
+
+/* -----------------------------------------
+   01. WHATSAPP HEADING
+   ----------------------------------------- */
+
+.contact-section .enquiry-form .form-heading > span {
+    color: var(--wa-teal) !important;
+}
+
+.contact-section .enquiry-form .form-heading h3 {
+    color: var(--wa-deep) !important;
+}
+
+.contact-section .enquiry-form .form-heading p {
+    color: var(--wa-muted) !important;
+}
+
+/* -----------------------------------------
+   02. WHATSAPP ICON AND ICON BADGE
+   ----------------------------------------- */
+
+.contact-section .enquiry-form .form-heading svg,
+.contact-section .enquiry-form .form-heading i,
+.contact-section .enquiry-form .whatsapp-icon,
+.contact-section .enquiry-form .whatsapp-logo,
+.contact-section .enquiry-form .whatsapp-mark,
+.contact-section .enquiry-form .wa-icon {
+    color: var(--wa-deep) !important;
+    border-color: var(--wa-border) !important;
+}
+
+.contact-section .enquiry-form .form-heading svg {
+    stroke: var(--wa-deep) !important;
+}
+
+.contact-section .enquiry-form .form-heading svg [stroke] {
+    stroke: var(--wa-deep) !important;
+}
+
+/* Give the icon's immediate badge a green treatment */
+
+.contact-section .enquiry-form .form-heading div:has(> svg),
+.contact-section .enquiry-form .form-heading span:has(> svg),
+.contact-section .enquiry-form .form-heading div:has(> i),
+.contact-section .enquiry-form .form-heading span:has(> i) {
+    background-color: var(--wa-soft) !important;
+    border-color: var(--wa-border) !important;
+}
+
+/* -----------------------------------------
+   03. LABELS
+   ----------------------------------------- */
+
+.contact-section .enquiry-form label {
+    color: var(--wa-text) !important;
+}
+
+/* -----------------------------------------
+   04. INPUTS, SELECT AND TEXTAREA
+   ----------------------------------------- */
+
+.contact-section .enquiry-form input,
+.contact-section .enquiry-form select,
+.contact-section .enquiry-form textarea {
+    background-color: #FFFFFF !important;
+    color: var(--wa-text) !important;
+    border: 1px solid var(--wa-border) !important;
+}
+
+.contact-section .enquiry-form input::placeholder,
+.contact-section .enquiry-form textarea::placeholder {
+    color: #82998C !important;
+    opacity: 1;
+}
+
+.contact-section .enquiry-form input:focus,
+.contact-section .enquiry-form select:focus,
+.contact-section .enquiry-form textarea:focus {
+    outline: none !important;
+    border-color: var(--wa-green) !important;
+    box-shadow: 0 0 0 3px rgba(37, 211, 102, 0.15) !important;
+}
+
+/* -----------------------------------------
+   05. CONTINUE TO WHATSAPP BUTTON
+   ----------------------------------------- */
+
+.contact-section .enquiry-form button[type="submit"],
+.contact-section .enquiry-form .submit-button,
+.contact-section .enquiry-form .button-copper {
+    background: var(--wa-green) !important;
+    color: #FFFFFF !important;
+    border-color: var(--wa-green) !important;
+}
+
+.contact-section .enquiry-form button[type="submit"] span {
+    color: #FFFFFF !important;
+}
+
+.contact-section .enquiry-form button[type="submit"]:hover {
+    background: var(--wa-teal) !important;
+    border-color: var(--wa-teal) !important;
+}
+
+/* -----------------------------------------
+   06. HELPER TEXT
+   ----------------------------------------- */
+
+.contact-section .enquiry-form .form-note {
+    color: var(--wa-muted) !important;
+}
+
+/* -----------------------------------------
+   07. WHATSAPP DECORATIVE WALLPAPER
+   ----------------------------------------- */
+
+.contact-section .enquiry-form::before,
+.contact-section .enquiry-form::after {
+    filter: hue-rotate(110deg) saturate(1.15) !important;
+}
+
+/* -----------------------------------------
+   08. KEEP FORM CONTENT ABOVE WALLPAPER
+   ----------------------------------------- */
+
+.contact-section .enquiry-form > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* WhatsApp enquiry title — green branding */
+
+.contact-section .enquiry-form .form-heading > span,
+.contact-section .enquiry-form .form-heading span:first-child,
+.contact-section .enquiry-form .whatsapp-heading,
+.contact-section .enquiry-form .whatsapp-title {
+    color: #128C7E !important;
+}
+
+/* Supporting text below the title */
+
+.contact-section .enquiry-form .form-heading p {
+    color: #527465 !important;
+}
+
+/* WHATSAPP ENQUIRY — FORCE WHATSAPP GREEN */
+
+#enquiry-form .form-heading span,
+#enquiry-form .form-heading strong,
+#enquiry-form .form-heading b,
+#enquiry-form .form-heading .form-kicker,
+#enquiry-form .form-heading .form-label,
+#enquiry-form .form-heading .section-tag,
+#enquiry-form .form-heading .eyebrow {
+    color: #128C7E !important;
+}
+
+/* Supporting tagline */
+
+#enquiry-form .form-heading p {
+    color: #527465 !important;
+}
+
+/* WHATSAPP ENQUIRY — INCREASE HEADING SIZE */
+
+#enquiry-form .form-heading span {
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.16em !important;
+    line-height: 1.4 !important;
+    color: #128C7E !important;
+}
