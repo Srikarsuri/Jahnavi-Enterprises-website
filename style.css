@@ -8671,3 +8671,259 @@ canvas {
     }
 
 }
+
+/* =====================================================
+   JAHNAVI ENTERPRISES
+   RESPONSIVE LAPTOP OPTIMISATION
+   Applies to laptop and compact desktop screens only.
+   Existing colours and mobile styling remain unchanged.
+   ===================================================== */
+
+@media screen and (min-width: 901px) and (max-width: 1440px) {
+
+    /* CONTENT WIDTH */
+
+    .container,
+    .nav-wrap,
+    .hero-inner {
+        width: min(1120px, calc(100% - 80px));
+    }
+
+
+    /* HEADER */
+
+    .nav-wrap {
+        gap: 20px;
+    }
+
+    .brand {
+        min-width: 205px;
+    }
+
+    .main-nav {
+        gap: 25px;
+        margin-right: 25px;
+    }
+
+
+    /* HERO */
+
+    .hero,
+    .hero-inner {
+        min-height: 650px;
+    }
+
+    .hero-inner {
+        padding-top: clamp(82px, 7vw, 100px);
+        padding-bottom: 30px;
+    }
+
+    .hero h1 {
+        font-size: clamp(54px, 5.8vw, 82px);
+        line-height: .99;
+    }
+
+    .hero-lede {
+        max-width: 470px;
+        font-size: 14px;
+        margin: 24px 0 28px;
+    }
+
+    .hero-note {
+        width: 235px;
+        bottom: 95px;
+    }
+
+
+    /* INTRODUCTION */
+
+    .intro-strip {
+        padding: 54px 0;
+    }
+
+    .intro-grid {
+        gap: 32px;
+    }
+
+    .intro-statement {
+        font-size: clamp(29px, 3vw, 40px);
+    }
+
+
+    /* PROOF / STATISTICS */
+
+    .proof-grid > div {
+        padding: 22px 18px;
+    }
+
+
+    /* COMMON SECTION SPACING */
+
+    .section {
+        padding: 88px 0;
+    }
+
+    .section-top {
+        gap: 42px;
+        margin-bottom: 42px;
+    }
+
+    .section-top h2,
+    .expertise-layout h2,
+    .future-layout h2 {
+        font-size: clamp(43px, 4.8vw, 66px);
+    }
+
+
+    /* SOLUTIONS / PRODUCT CARDS */
+
+    .solution-grid {
+        gap: 14px;
+    }
+
+    .solution-body {
+        padding: 20px;
+    }
+
+    .solution-body h3 {
+        font-size: 19px;
+    }
+
+
+    /* TIME AND QUALITY */
+
+    .commitment-section {
+        padding: 86px 0;
+    }
+
+    .commitment-layout {
+        gap: 65px;
+    }
+
+    .commitment-heading h2 {
+        font-size: clamp(44px, 4.8vw, 64px);
+    }
+
+    .promise-card {
+        padding: 23px;
+        gap: 16px;
+    }
+
+    .promise-card h3 {
+        font-size: 21px;
+    }
+
+
+    /* MANUFACTURING */
+
+    .manufacturing-visual {
+        height: 370px;
+    }
+
+    .manufacturing-overlay strong {
+        font-size: 48px;
+    }
+
+    .capability-grid div {
+        padding: 15px 8px;
+        font-size: 11px;
+    }
+
+    .machine-block {
+        margin-top: 54px;
+    }
+
+    .machine-list {
+        column-gap: 24px;
+    }
+
+
+    /* PROCESS */
+
+    .process-section {
+        padding: 84px 0;
+    }
+
+    .process-grid div {
+        min-height: 115px;
+        padding: 18px;
+    }
+
+
+    /* INDUSTRIES */
+
+    .industry-grid div {
+        min-height: 100px;
+        padding: 17px;
+    }
+
+
+    /* ENGINEERING EXPERTISE */
+
+    .expertise-layout {
+        gap: 65px;
+    }
+
+    .expertise-list {
+        column-gap: 22px;
+    }
+
+
+    /* STRENGTHS */
+
+    .strength-section {
+        padding: 82px 0;
+    }
+
+    .strength-head {
+        margin-bottom: 38px;
+    }
+
+    .strength-grid article {
+        min-height: 165px;
+        padding: 21px;
+    }
+
+
+    /* FUTURE ROADMAP */
+
+    .future-layout {
+        gap: 70px;
+    }
+
+
+    /* ABOUT */
+
+    .about-section,
+    .about-photo {
+        min-height: 510px;
+    }
+
+    .about-content {
+        padding: 70px clamp(32px, 5vw, 80px);
+    }
+
+    .about-content h2 {
+        font-size: clamp(40px, 4.2vw, 56px);
+    }
+
+
+    /* CONTACT */
+
+    .contact-section {
+        padding: 86px 0;
+    }
+
+    .contact-layout {
+        gap: 65px;
+    }
+
+    .contact-copy h2 {
+        font-size: clamp(44px, 4.8vw, 64px);
+    }
+
+    .enquiry-form {
+        padding: 30px;
+    }
+
+}
